@@ -1,0 +1,130 @@
+{
+  "Logistic Regression": {
+    "params": {
+      "C": "1.0",
+      "class_weight": "None",
+      "dual": "False",
+      "fit_intercept": "True",
+      "intercept_scaling": "1",
+      "l_ratio": "None",
+      "max_iter": "1000",
+      "multi_class": "auto",
+      "n_jobs": "None",
+      "penalty": "l2",
+      "random_state": "42",
+      "solver": "lbfgs",
+      "tol": "0.0001",
+      "verbose": "0",
+      "warm_start": "False"
+    },
+    "metrics": {
+      "Accuracy": 0.732,
+      "AUC": 0.769058,
+      "Recall": 0.857143,
+      "Prec.": 0.781223,
+      "F1": 0.816753,
+      "Kappa": 0.319153,
+      "MCC": 0.327334,
+      "TT": 0.118
+    }
+  },
+  "Light Gradient Boosting Machine": {
+    "params": {
+      "boosting_type": "gbdt",
+      "class_weight": "None",
+      "colsample_bytree": "1.0",
+      "importance_type": "split",
+      "learning_rate": "0.1",
+      "max_depth": "-1",
+      "min_child_samples": "20",
+      "min_child_weight": "0.001",
+      "min_split_gain": "0.0",
+      "n_estimators": "100",
+      "n_jobs": "1",
+      "num_leaves": "31",
+      "objective": "None",
+      "random_state": "42",
+      "reg_alpha": "0.0",
+      "reg_lambda": "0.0",
+      "subsample": "1.0",
+      "subsample_for_bin": "200000",
+      "subsample_freq": "0"
+    },
+    "metrics": {
+      "Accuracy": 0.737333,
+      "AUC": 0.763048,
+      "Recall": 0.851429,
+      "Prec.": 0.789839,
+      "F1": 0.819392,
+      "Kappa": 0.340192,
+      "MCC": 0.343747,
+      "TT": 0.084
+    }
+  },
+  "Extra Trees Classifier": {
+    "params": {
+      "bootstrap": "False",
+      "ccp_alpha": "0.0",
+      "class_weight": "None",
+      "criterion": "gini",
+      "max_depth": "None",
+      "max_features": "sqrt",
+      "max_leaf_nodes": "None",
+      "max_samples": "None",
+      "min_impurity_decrease": "0.0",
+      "min_samples_leaf": "1",
+      "min_samples_split": "2",
+      "min_weight_fraction_leaf": "0.0",
+      "monotonic_cst": "None",
+      "n_estimators": "100",
+      "n_jobs": "1",
+      "oob_score": "False",
+      "random_state": "42",
+      "verbose": "0",
+      "warm_start": "False"
+    },
+    "metrics": {
+      "Accuracy": 0.738667,
+      "AUC": 0.754836,
+      "Recall": 0.885714,
+      "Prec.": 0.774402,
+      "F1": 0.825297,
+      "Kappa": 0.311107,
+      "MCC": 0.329527,
+      "TT": 0.134
+    }
+  },
+  "Random Forest Classifier": {
+    "params": {
+      "bootstrap": "True",
+      "ccp_alpha": "0.0",
+      "class_weight": "None",
+      "criterion": "gini",
+      "max_depth": "None",
+      "max_features": "sqrt",
+      "max_leaf_nodes": "None",
+      "max_samples": "None",
+      "min_impurity_decrease": "0.0",
+      "min_samples_leaf": "1",
+      "min_samples_split": "2",
+      "min_weight_fraction_leaf": "0.0",
+      "monotonic_cst": "None",
+      "n_estimators": "100",
+      "n_jobs": "1",
+      "oob_score": "False",
+      "random_state": "42",
+      "verbose": "0",
+      "warm_start": "False"
+    },
+    "metrics": {
+      "Accuracy": 0.752,
+      "AUC": 0.783026,
+      "Recall": 0.902857,
+      "Prec.": 0.779404,
+      "F1": 0.836154,
+      "Kappa": 0.33649,
+      "MCC": 0.353756,
+      "TT": 0.138
+    }
+  }
+}

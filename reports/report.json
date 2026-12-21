@@ -1,0 +1,181 @@
+{
+  "batch": "2e618fd0fe5792ac",
+  "dataset": {
+    "shift": 15,
+    "seed": 42,
+    "sha256": "8df72b1cd8b1f9bd558a468908de58c222881297aaa0203a1da2b00b8f1da0fe",
+    "sizes": {
+      "old": 600,
+      "update": 150,
+      "valid": 50,
+      "test": 200
+    }
+  },
+  "drift": {
+    "feature": "age",
+    "ks": 0.5633333333333334,
+    "p": 1.5059287729934563e-44,
+    "limit": 0.2,
+    "retrain": true
+  },
+  "selection": {
+    "algorithm": "rf",
+    "cv_f1": 0.836154,
+    "valid_f1": 0.825,
+    "valid_auc": 0.779047619047619,
+    "min_f1": 0.7,
+    "passed": true
+  },
+  "versions": {
+    "A": 1,
+    "B": 2,
+    "candidate_run": "5969165daafa44bf97d523af42d2ce6a"
+  },
+  "b_share": 0.5,
+  "requests": 200,
+  "cv": [
+    {
+      "algorithm": "rf",
+      "Model": "Random Forest Classifier",
+      "Accuracy": 0.752,
+      "AUC": 0.783026,
+      "Recall": 0.902857,
+      "Prec.": 0.779404,
+      "F1": 0.836154
+    },
+    {
+      "algorithm": "et",
+      "Model": "Extra Trees Classifier",
+      "Accuracy": 0.738667,
+      "AUC": 0.754836,
+      "Recall": 0.885714,
+      "Prec.": 0.774402,
+      "F1": 0.825297
+    },
+    {
+      "algorithm": "lightgbm",
+      "Model": "Light Gradient Boosting Machine",
+      "Accuracy": 0.737333,
+      "AUC": 0.763048,
+      "Recall": 0.851429,
+      "Prec.": 0.789839,
+      "F1": 0.819392
+    },
+    {
+      "algorithm": "lr",
+      "Model": "Logistic Regression",
+      "Accuracy": 0.732,
+      "AUC": 0.769058,
+      "Recall": 0.857143,
+      "Prec.": 0.781223,
+      "F1": 0.816753
+    }
+  ],
+  "ab": {
+    "A": {
+      "n": 104,
+      "accuracy": 0.6923076923076923,
+      "precision": 0.7159090909090909,
+      "recall": 0.9,
+      "f1": 0.7974683544303798,
+      "roc_auc": 0.7289915966386555,
+      "confusion": [
+        [
+          9,
+          25
+        ],
+        [
+          7,
+          63
+        ]
+      ],
+      "positive_rate": 0.6730769230769231,
+      "approval_proxy": 0.8461538461538461,
+      "utility_per_case": -0.5961538461538461
+    },
+    "B": {
+      "n": 96,
+      "accuracy": 0.7708333333333334,
+      "precision": 0.7790697674418605,
+      "recall": 0.9571428571428572,
+      "f1": 0.8589743589743589,
+      "roc_auc": 0.7431318681318682,
+      "confusion": [
+        [
+          7,
+          19
+        ],
+        [
+          3,
+          67
+        ]
+      ],
+      "positive_rate": 0.7291666666666666,
+      "approval_proxy": 0.8958333333333334,
+      "utility_per_case": -0.2916666666666667
+    },
+    "delta_accuracy": 0.07852564102564108,
+    "chi2_accuracy": 1.5617479087798736,
+    "p_accuracy": 0.21140947624852785,
+    "welch_p_utility": 0.37910932532409747,
+    "min_arm_size": 50,
+    "checks": {
+      "sample": true,
+      "both_classes": true,
+      "accuracy_up": true,
+      "accuracy_significant": false,
+      "recall_safe": true,
+      "f1_safe": true,
+      "utility_safe": true
+    },
+    "promote": false
+  },
+  "stages": {
+    "A": "Production",
+    "B": "Staging"
+  },
+  "dag": {
+    "run_id": "manual__2026-12-21T09:11:36.230382+00:00",
+    "state": "success",
+    "tasks": {
+      "prepare": "success",
+      "bootstrap": "success",
+      "drift_sensor": "success",
+      "drift_above_limit": "success",
+      "train": "success",
+      "validation_passed": "success",
+      "stage": "success",
+      "replay": "success",
+      "decide": "success"
+    },
+    "drift": {
+      "feature": "age",
+      "ks": 0.5633333333333334,
+      "p": 1.5059287729934563e-44,
+      "limit": 0.2,
+      "retrain": true
+    }
+  },
+  "control": {
+    "run_id": "manual__2026-12-21T09:11:30.680916+00:00",
+    "state": "success",
+    "tasks": {
+      "prepare": "success",
+      "bootstrap": "success",
+      "drift_sensor": "success",
+      "drift_above_limit": "success",
+      "train": "skipped",
+      "validation_passed": "skipped",
+      "stage": "skipped",
+      "replay": "skipped",
+      "decide": "skipped"
+    },
+    "drift": {
+      "feature": "age",
+      "ks": 0.07166666666666667,
+      "p": 0.41495976913980814,
+      "limit": 0.2,
+      "retrain": false
+    }
+  }
+}

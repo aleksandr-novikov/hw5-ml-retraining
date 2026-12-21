@@ -1,0 +1,16 @@
+.venv/
+.airflow/
+.env
+data/
+models/
+logs/
+runtime/
+mlruns/
+catboost_info/
+*.log
+*.pkl
+*.db
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
